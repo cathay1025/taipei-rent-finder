@@ -1,0 +1,10 @@
+{
+  "regions": ["信義區", "大安區", "中山區", "大同區", "松山區", "中正區"],
+  "priceMin": 25000,
+  "priceMax": 55000,
+  "types": ["整層住家", "住辦"],
+  "minBathrooms": 2,
+  "preferredBuildings": ["公寓1-3樓", "大樓", "透天"],
+  "priorityKeywords": ["可租補", "可分租", "需公證", "可轉租"],
+  "platforms": ["591", "永慶房屋", "信義房屋"]
+}
